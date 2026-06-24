@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrandStay Hotel HMS - Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-box">
+            <h1>GRANDSTAY HOTEL</h1>
+            <h3>Hotel Management System</h3>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" placeholder="Enter username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" placeholder="Enter password" required>
+                </div>
+                
+                <div id="errorMessage" class="error-message"></div>
+                
+                <button type="submit" class="btn-login">Login</button>
+                <button type="button" class="btn-reset" onclick="resetForm()">Clear</button>
+            </form>
+            
+            <div class="demo-users">
+                <p><strong>Demo Users:</strong></p>
+                <p>Admin: <code>admin / 123456</code></p>
+                <p>Receptionist: <code>receptionist / 123456</code></p>
+                <p>Housekeeper: <code>housekeeper / 123456</code></p>
+            </div>
+            
+            <footer class="login-footer">
+                <p>&copy; 2024 GrandStay Hotel. All rights reserved.</p>
+            </footer>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
